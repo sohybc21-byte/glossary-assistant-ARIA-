@@ -16,7 +16,9 @@
 </head>
 <body>
 <h1>A.R.I.A.</h1>
-<div class="orb" id="orb"></div><div id="login-box">
+<div class="orb" id="orb"></div>
+
+<div id="login-box">
   <input id="username" placeholder="Username">
   <input id="password" type="password" placeholder="Password">
   <button onclick="login()">Login</button>
@@ -26,7 +28,8 @@
 <div id="ask-box" style="display:none">
   <input id="question" placeholder="Ask about a term..." size="40">
   <button onclick="ask()">Ask</button>
-<button onclick="startListening()">🎤 Speak</button>
+  <button onclick="startListening()">🎤 Speak</button>
+  <button onclick="checkLogs()">🛡️ Check Logs</button>
 </div>
 
 <div id="answer"></div>
@@ -60,11 +63,23 @@ async function ask() {
   const answer = document.getElementById("answer");
   if (data.results && data.results.length) {
     answer.innerHTML = data.results.map(r => "<b>" + r.term + "</b>: " + r.definition).join("<br><br>");
-speak(data.results[0].definition);
+    speak(data.results[0].definition);
   } else {
     answer.innerText = "Nothing found.";
   }
 }
+
+async function checkLogs() {
+  const res = await fetch("/logs");
+  const data = await res.json();
+  const answer = document.getElementById("answer");
+  if (data.alerts && data.alerts.length) {
+    answer.innerHTML = "<b>Security Alerts:</b><br>" + data.alerts.join("<br>");
+  } else {
+    answer.innerText = "No threats detected.";
+  }
+}
+
 function startListening() {
   const recognition = new (window.SpeechRecognition || window.webkitSpeechRecognition)();
   recognition.lang = "en-US";
