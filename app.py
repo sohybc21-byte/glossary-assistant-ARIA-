@@ -1,3 +1,4 @@
+import os
 from flask import Flask, render_template, request, jsonify, session
 from search import lookup
 from log_analyzer_core import check_logs
@@ -5,7 +6,7 @@ from auth import create_user, check_password
 from datetime import datetime
 
 app = Flask(__name__)
-app.secret_key = "dev-secret-change-later"
+app.secret_key = os.environ.get("SECRET_KEY", "dev-secret-change-later")
 
 def log_attempt(username, success):
     status = "SUCCESS" if success else "FAILED"
@@ -50,4 +51,4 @@ def logs():
     return jsonify({"alerts": alerts})
 
 if __name__ == "__main__":
-    app.run(debug=True)
+    app.run()
