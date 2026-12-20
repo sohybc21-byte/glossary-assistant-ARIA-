@@ -1,0 +1,1537 @@
+[
+  {
+    "term": "Adversarial artificial intelligence",
+    "definition": "A technique that manipulates artificial intelligence (AI) and machine learning (ML) technology to conduct attacks more efficiently",
+    "source": "Course 1 glossary.pdf"
+  },
+  {
+    "term": "Antivirus software",
+    "definition": "A software program used to prevent, detect, and eliminate malware and viruses",
+    "source": "Course 1 glossary.pdf"
+  },
+  {
+    "term": "Asset",
+    "definition": "An item perceived as having value to an organization",
+    "source": "Course 1 glossary.pdf"
+  },
+  {
+    "term": "Availability",
+    "definition": "The idea that data is accessible to those who are authorized to access it",
+    "source": "Course 1 glossary.pdf"
+  },
+  {
+    "term": "Business Email Compromise (BEC)",
+    "definition": "A type of phishing attack where a threat actor impersonates a known source to obtain financial advantage",
+    "source": "Course 1 glossary.pdf"
+  },
+  {
+    "term": "Cloud security",
+    "definition": "The process of ensuring that assets stored in the cloud are properly configured and access to those assets is limited to authorized users",
+    "source": "Course 1 glossary.pdf"
+  },
+  {
+    "term": "Compliance",
+    "definition": "The process of adhering to internal standards and external regulations",
+    "source": "Course 1 glossary.pdf"
+  },
+  {
+    "term": "Computer virus",
+    "definition": "see “virus”",
+    "source": "Course 1 glossary.pdf"
+  },
+  {
+    "term": "Confidentiality",
+    "definition": "The idea that only authorized users can access specific assets or data",
+    "source": "Course 1 glossary.pdf"
+  },
+  {
+    "term": "Confidentiality, integrity, availability (CIA) triad",
+    "definition": "A model that helps inform how organizations consider risk when setting up systems and security policies",
+    "source": "Course 1 glossary.pdf"
+  },
+  {
+    "term": "Cryptographic attack",
+    "definition": "An attack that affects secure forms of communication between a sender and intended recipient",
+    "source": "Course 1 glossary.pdf"
+  },
+  {
+    "term": "Cybersecurity (or security)",
+    "definition": "The practice of ensuring confidentiality, integrity, and availability of information by protecting networks, devices, people, and data from unauthorized access or criminal exploitation",
+    "source": "Course 1 glossary.pdf"
+  },
+  {
+    "term": "Database",
+    "definition": "An organized collection of information or data",
+    "source": "Course 1 glossary.pdf"
+  },
+  {
+    "term": "Data point",
+    "definition": "A specific piece of information",
+    "source": "Course 1 glossary.pdf"
+  },
+  {
+    "term": "Hacker",
+    "definition": "Any person who uses computers to gain access to computer systems, networks, or data",
+    "source": "Course 1 glossary.pdf"
+  },
+  {
+    "term": "Hacktivist",
+    "definition": "A person who uses hacking to achieve a political goal",
+    "source": "Course 1 glossary.pdf"
+  },
+  {
+    "term": "Health Insurance Portability and Accountability Act (HIPAA)",
+    "definition": "A U.S. federal law established to protect patients’ health information",
+    "source": "Course 1 glossary.pdf"
+  },
+  {
+    "term": "Integrity",
+    "definition": "The idea that the data is correct, authentic, and reliable",
+    "source": "Course 1 glossary.pdf"
+  },
+  {
+    "term": "Internal threat",
+    "definition": "A current or former employee, external vendor, or trusted partner who poses a security risk",
+    "source": "Course 1 glossary.pdf"
+  },
+  {
+    "term": "Intrusion detection system (IDS)",
+    "definition": "An application that monitors system activity and alerts on possible intrusions",
+    "source": "Course 1 glossary.pdf"
+  },
+  {
+    "term": "Linux",
+    "definition": "An open-source operating system",
+    "source": "Course 1 glossary.pdf"
+  },
+  {
+    "term": "Log",
+    "definition": "A record of events that occur within an organization's systems nano: A command-line file editor that is available by default in many Linux distributions",
+    "source": "Course 1 glossary.pdf"
+  },
+  {
+    "term": "Malware",
+    "definition": "Software designed to harm devices or networks",
+    "source": "Course 1 glossary.pdf"
+  },
+  {
+    "term": "Network protocol analyzer (packet sniffer)",
+    "definition": "A tool designed to capture and analyze data traffic within a network",
+    "source": "Course 1 glossary.pdf"
+  },
+  {
+    "term": "Network security",
+    "definition": "The practice of keeping an organization's network infrastructure secure from unauthorized access",
+    "source": "Course 1 glossary.pdf"
+  },
+  {
+    "term": "Open Web Application Security Project (OWASP)",
+    "definition": "A non-profit organization focused on improving software security",
+    "source": "Course 1 glossary.pdf"
+  },
+  {
+    "term": "Order of volatility",
+    "definition": "A sequence outlining the order of data that must be preserved from first to last",
+    "source": "Course 1 glossary.pdf"
+  },
+  {
+    "term": "Password attack",
+    "definition": "An attempt to access password secured devices, systems, networks, or data",
+    "source": "Course 1 glossary.pdf"
+  },
+  {
+    "term": "Personally identifiable information (PII)",
+    "definition": "Any information used to infer an individual's identity",
+    "source": "Course 1 glossary.pdf"
+  },
+  {
+    "term": "Phishing",
+    "definition": "The use of digital communications to trick people into revealing sensitive data or deploying malicious software",
+    "source": "Course 1 glossary.pdf"
+  },
+  {
+    "term": "Physical attack",
+    "definition": "A security incident that affects not only digital but also physical environments where the incident is deployed",
+    "source": "Course 1 glossary.pdf"
+  },
+  {
+    "term": "Physical social engineering",
+    "definition": "An attack in which a threat actor impersonates an employee, customer, or vendor to obtain unauthorized access to a physical location",
+    "source": "Course 1 glossary.pdf"
+  },
+  {
+    "term": "Privacy protection",
+    "definition": "The act of safeguarding personal information from unauthorized use",
+    "source": "Course 1 glossary.pdf"
+  },
+  {
+    "term": "Programming",
+    "definition": "A process that can be used to create a specific set of instructions for a computer to execute tasks",
+    "source": "Course 1 glossary.pdf"
+  },
+  {
+    "term": "Protected health information (PHI)",
+    "definition": "Information that relates to the past, present, or future physical or mental health or condition of an individual",
+    "source": "Course 1 glossary.pdf"
+  },
+  {
+    "term": "Protecting and preserving evidence",
+    "definition": "The process of properly working with fragile and volatile digital evidence",
+    "source": "Course 1 glossary.pdf"
+  },
+  {
+    "term": "Security architecture",
+    "definition": "A type of security design composed of multiple components, such as tools and processes, that are used to protect an organization from risks and external threats",
+    "source": "Course 1 glossary.pdf"
+  },
+  {
+    "term": "Security controls",
+    "definition": "Safeguards designed to reduce specific security risks",
+    "source": "Course 1 glossary.pdf"
+  },
+  {
+    "term": "Security ethics",
+    "definition": "Guidelines for making appropriate decisions as a security professional",
+    "source": "Course 1 glossary.pdf"
+  },
+  {
+    "term": "Security frameworks",
+    "definition": "Guidelines used for building plans to help mitigate risk and threats to data and privacy",
+    "source": "Course 1 glossary.pdf"
+  },
+  {
+    "term": "Security governance",
+    "definition": "Practices that help support, define, and direct security efforts of an organization",
+    "source": "Course 1 glossary.pdf"
+  },
+  {
+    "term": "Security information and event management (SIEM)",
+    "definition": "An application that collects and analyzes log data to monitor critical activities for an organization",
+    "source": "Course 1 glossary.pdf"
+  },
+  {
+    "term": "Security posture",
+    "definition": "An organization’s ability to manage its defense of critical assets and data and react to change",
+    "source": "Course 1 glossary.pdf"
+  },
+  {
+    "term": "Sensitive personally identifiable information (SPII)",
+    "definition": "A specific type of PII that falls under stricter handling guidelines",
+    "source": "Course 1 glossary.pdf"
+  },
+  {
+    "term": "Social engineering",
+    "definition": "A manipulation technique that exploits human error to gain private information, access, or valuables",
+    "source": "Course 1 glossary.pdf"
+  },
+  {
+    "term": "Social media phishing",
+    "definition": "A type of attack where a threat actor collects detailed information about their target on social media sites before initiating the attack",
+    "source": "Course 1 glossary.pdf"
+  },
+  {
+    "term": "Spear phishing",
+    "definition": "A malicious email attack targeting a specific user or group of users, appearing to originate from a trusted source",
+    "source": "Course 1 glossary.pdf"
+  },
+  {
+    "term": "SQL (Structured Query Language)",
+    "definition": "A programming language used to create, interact with, and request information from a database",
+    "source": "Course 1 glossary.pdf"
+  },
+  {
+    "term": "Supply-chain attack",
+    "definition": "An attack that targets systems, applications, hardware, and/or software to locate a vulnerability where malware can be deployed",
+    "source": "Course 1 glossary.pdf"
+  },
+  {
+    "term": "Technical skills",
+    "definition": "Skills that require knowledge of specific tools, procedures, and policies",
+    "source": "Course 1 glossary.pdf"
+  },
+  {
+    "term": "Threat",
+    "definition": "Any circumstance or event that can negatively impact assets",
+    "source": "Course 1 glossary.pdf"
+  },
+  {
+    "term": "Threat actor",
+    "definition": "Any person or group who presents a security risk",
+    "source": "Course 1 glossary.pdf"
+  },
+  {
+    "term": "Transferable skills",
+    "definition": "Skills from other areas that can apply to different careers",
+    "source": "Course 1 glossary.pdf"
+  },
+  {
+    "term": "USB baiting",
+    "definition": "An attack in which a threat actor strategically leaves a malware USB stick for an employee to find and install to unknowingly infect a network",
+    "source": "Course 1 glossary.pdf"
+  },
+  {
+    "term": "Virus",
+    "definition": "Malicious code written to interfere with computer operations and cause damage to data and software",
+    "source": "Course 1 glossary.pdf"
+  },
+  {
+    "term": "Vishing",
+    "definition": "The exploitation of electronic voice communication to obtain sensitive information or to impersonate a known source",
+    "source": "Course 1 glossary.pdf"
+  },
+  {
+    "term": "Watering hole attack",
+    "definition": "A type of attack when a threat actor compromises a website frequently visited by a specific group of users",
+    "source": "Course 1 glossary.pdf"
+  },
+  {
+    "term": "Assess",
+    "definition": "The fifth step of the NIST RMF that means to determine if established controls are implemented correctly",
+    "source": "Course 2 glossary.pdf"
+  },
+  {
+    "term": "Attack vectors",
+    "definition": "The pathways attackers use to penetrate security defenses",
+    "source": "Course 2 glossary.pdf"
+  },
+  {
+    "term": "Authentication",
+    "definition": "The process of verifying who someone is",
+    "source": "Course 2 glossary.pdf"
+  },
+  {
+    "term": "Authorization",
+    "definition": "The concept of granting access to specific resources in a system",
+    "source": "Course 2 glossary.pdf"
+  },
+  {
+    "term": "Authorize",
+    "definition": "The sixth step of the NIST RMF that refers to being accountable for the security and privacy risks that might exist in an organization",
+    "source": "Course 2 glossary.pdf"
+  },
+  {
+    "term": "Biometrics",
+    "definition": "The unique physical characteristics that can be used to verify a person’s identity",
+    "source": "Course 2 glossary.pdf"
+  },
+  {
+    "term": "Business continuity",
+    "definition": "An organization's ability to maintain their everyday productivity by establishing risk disaster recovery plans",
+    "source": "Course 2 glossary.pdf"
+  },
+  {
+    "term": "Categorize",
+    "definition": "The second step of the NIST RMF that is used to develop risk management processes and tasks",
+    "source": "Course 2 glossary.pdf"
+  },
+  {
+    "term": "Chronicle",
+    "definition": "A cloud-native tool designed to retain, analyze, and search data",
+    "source": "Course 2 glossary.pdf"
+  },
+  {
+    "term": "Detect",
+    "definition": "A NIST core function related to identifying potential security incidents and improving monitoring capabilities to increase the speed and efficiency of detections",
+    "source": "Course 2 glossary.pdf"
+  },
+  {
+    "term": "Encryption",
+    "definition": "The process of converting data from a readable format to an encoded format",
+    "source": "Course 2 glossary.pdf"
+  },
+  {
+    "term": "External threat",
+    "definition": "Anything outside the organization that has the potential to harm organizational assets",
+    "source": "Course 2 glossary.pdf"
+  },
+  {
+    "term": "Identify",
+    "definition": "A NIST core function related to management of cybersecurity risk and its effect on an organization’s people and assets",
+    "source": "Course 2 glossary.pdf"
+  },
+  {
+    "term": "Implement",
+    "definition": "The fourth step of the NIST RMF that means to implement security and privacy plans for an organization",
+    "source": "Course 2 glossary.pdf"
+  },
+  {
+    "term": "Incident response",
+    "definition": "An organization’s quick attempt to identify an attack, contain the damage, and correct the effects of a security breach",
+    "source": "Course 2 glossary.pdf"
+  },
+  {
+    "term": "Metrics",
+    "definition": "Key technical attributes such as response time, availability, and failure rate, which are used to assess the performance of a software application",
+    "source": "Course 2 glossary.pdf"
+  },
+  {
+    "term": "Monitor",
+    "definition": "The seventh step of the NIST RMF that means be aware of how systems are operating National Institute of Standards and Technology (NIST) Cybersecurity Framework (CSF): A voluntary framework that consists of standards, guidelines, and best practices to manage cybersecurity risk National Institute of Standards and Technology (NIST) Special Publication (S.P.) 800-53: A unified framework for protecting the security of information systems within the U.S. federal government Open Web Application Security Project/Open Worldwide Application Security",
+    "source": "Course 2 glossary.pdf"
+  },
+  {
+    "term": "Project (OWASP)",
+    "definition": "A non-profit organization focused on improving software security",
+    "source": "Course 2 glossary.pdf"
+  },
+  {
+    "term": "Operating system (OS)",
+    "definition": "The interface between computer hardware and the user",
+    "source": "Course 2 glossary.pdf"
+  },
+  {
+    "term": "Playbook",
+    "definition": "A manual that provides details about any operational action",
+    "source": "Course 2 glossary.pdf"
+  },
+  {
+    "term": "Prepare",
+    "definition": "The first step of the NIST RMF related to activities that are necessary to manage security and privacy risks before a breach occurs",
+    "source": "Course 2 glossary.pdf"
+  },
+  {
+    "term": "Protect",
+    "definition": "A NIST core function used to protect an organization through the implementation of policies, procedures, training, and tools that help mitigate cybersecurity threats",
+    "source": "Course 2 glossary.pdf"
+  },
+  {
+    "term": "Ransomware",
+    "definition": "Type of malicious attack where attackers encrypt an organization’s data and demand payment to restore access",
+    "source": "Course 2 glossary.pdf"
+  },
+  {
+    "term": "Recover",
+    "definition": "A NIST core function related to returning affected systems back to normal operation",
+    "source": "Course 2 glossary.pdf"
+  },
+  {
+    "term": "Respond",
+    "definition": "A NIST core function related to making sure that the proper procedures are used to contain, neutralize, and analyze security incidents, and implement improvements to the security process",
+    "source": "Course 2 glossary.pdf"
+  },
+  {
+    "term": "Risk",
+    "definition": "Anything that can impact confidentiality, integrity, or availability of an asset",
+    "source": "Course 2 glossary.pdf"
+  },
+  {
+    "term": "Risk mitigation",
+    "definition": "The process of having the right procedures and rules in place to quickly reduce the impact of a risk like a breach",
+    "source": "Course 2 glossary.pdf"
+  },
+  {
+    "term": "Security audit",
+    "definition": "A review of an organization's security controls, policies, and procedures against a set of expectations",
+    "source": "Course 2 glossary.pdf"
+  },
+  {
+    "term": "Security orchestration, automation, and response (SOAR)",
+    "definition": "A collection of applications, tools, and workflows that use automation to respond to security events",
+    "source": "Course 2 glossary.pdf"
+  },
+  {
+    "term": "Select",
+    "definition": "The third step of the NIST RMF that means to choose, customize, and capture documentation of the controls that protect an organization",
+    "source": "Course 2 glossary.pdf"
+  },
+  {
+    "term": "Shared responsibility",
+    "definition": "The idea that all individuals within an organization take an active role in lowering risk and maintaining both physical and virtual security",
+    "source": "Course 2 glossary.pdf"
+  },
+  {
+    "term": "SIEM tools",
+    "definition": "A software platform that collects, analyzes, and correlates security data from various sources across your IT infrastructure that helps identify and respond to security threats in real-time, investigate security incidents, and comply with security regulations",
+    "source": "Course 2 glossary.pdf"
+  },
+  {
+    "term": "Splunk Cloud",
+    "definition": "A cloud-hosted tool used to collect, search, and monitor log data",
+    "source": "Course 2 glossary.pdf"
+  },
+  {
+    "term": "Splunk Enterprise",
+    "definition": "A self-hosted tool used to retain, analyze, and search an organization's log data to provide security information and alerts in real-time",
+    "source": "Course 2 glossary.pdf"
+  },
+  {
+    "term": "Vulnerability",
+    "definition": "A weakness that can be exploited by a threat",
+    "source": "Course 2 glossary.pdf"
+  },
+  {
+    "term": "Active packet sniffing",
+    "definition": "A type of attack where data packets are manipulated in transit",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Address Resolution Protocol (ARP)",
+    "definition": "Used to determine the MAC address of the next router or device to traverse",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Bandwidth",
+    "definition": "The maximum data transmission capacity over a network, measured by bits per second",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Baseline configuration",
+    "definition": "A documented set of specifications within a system that is used as a basis for future builds, releases, and updates",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Bluetooth",
+    "definition": "Used for wireless communication with nearby physical devices",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Botnet",
+    "definition": "A collection of computers infected by malware that are under the control of a single threat actor, known as the “bot-herder\"",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Cloud-based firewalls",
+    "definition": "Software firewalls that are hosted by the cloud service provider",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Cloud computing",
+    "definition": "The practice of using remote servers, application, and network services that are hosted on the internet instead of on local physical devices",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Cloud network",
+    "definition": "A collection of servers or computers that stores resources and data in remote data centers that can be accessed via the internet",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Controlled zone",
+    "definition": "A subnet that protects the internal network from the uncontrolled zone",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Data packet",
+    "definition": "A basic unit of information that travels from one device to another within a network",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Denial of service (DoS) attack",
+    "definition": "An attack that targets a network or server and floods it with network traffic",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Distributed denial of service (DDoS) attack",
+    "definition": "A type of denial of service attack that uses multiple devices or servers located in different locations to flood the target network with unwanted traffic",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Domain Name System (DNS)",
+    "definition": "A networking protocol that translates internet domain names into IP addresses",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Encapsulation",
+    "definition": "A process performed by a VPN service that protects your data by wrapping sensitive data in other data packets",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "File Transfer Protocol (FTP)",
+    "definition": "Used to transfer files from one device to another over a network",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Firewall",
+    "definition": "A network security device that monitors traffic to or from your network",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Forward proxy server",
+    "definition": "A server that regulates and restricts a person’s access to the internet",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Hardware",
+    "definition": "The physical components of a computer",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Hub",
+    "definition": "A network device that broadcasts information to every device on the network",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Hypertext Transfer Protocol (HTTP)",
+    "definition": "An application layer protocol that provides a method of communication between clients and website servers",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Hypertext Transfer Protocol Secure (HTTPS)",
+    "definition": "A network protocol that provides a secure method of communication between clients and servers",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Identity and access management (IAM)",
+    "definition": "A collection of processes and technologies that helps organizations manage digital identities in their environment",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "IEEE 802.11 (Wi-Fi)",
+    "definition": "A set of standards that define communication for wireless LANs",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Internet Control Message Protocol (ICMP)",
+    "definition": "An internet protocol used by devices to tell each other about data transmission errors across the network",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Internet Control Message Protocol (ICMP) flood",
+    "definition": "A type of DoS attack performed by an attacker repeatedly sending ICMP request packets to a network server",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Internet Protocol (IP)",
+    "definition": "A set of standards used for routing and addressing data packets as they travel between devices on a network",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Internet Protocol (IP) address",
+    "definition": "A unique string of characters that identifies the location of a device on the internet",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "IP spoofing",
+    "definition": "A network attack performed when an attacker changes the source IP of a data packet to impersonate an authorized system and gain access to a network",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Local area network (LAN)",
+    "definition": "A network that spans small areas like an office building, a school, or a home",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Media Access Control (MAC) address",
+    "definition": "A unique alphanumeric identifier that is assigned to each physical device on a network",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Modem",
+    "definition": "A device that connects your router to the internet and brings internet access to the LAN",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Multi-factor authentication (MFA)",
+    "definition": "A technology that requires at least two distinct forms of identification National Institute of Standards and Technology (NIST) Cybersecurity Framework (CSF): A voluntary framework that consists of standards, guidelines, and best practices to manage cybersecurity risk",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Network",
+    "definition": "A group of connected devices",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Network log analysis",
+    "definition": "The process of examining network logs to identify events of interest",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Network protocols",
+    "definition": "A set of rules used by two or more devices on a network to describe the order of delivery of data and the structure of data",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Network segmentation",
+    "definition": "A security technique that divides the network into segments",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Open systems interconnection (OSI) model",
+    "definition": "A standardized concept that describes the seven layers computers use to communicate and send data over the network",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "On-path attack",
+    "definition": "An attack where a malicious actor places themselves in the middle of an authorized connection and intercepts or alters the data in transit",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Packet sniffing",
+    "definition": "The practice of capturing and inspecting data packets across a network",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Passive packet sniffing",
+    "definition": "A type of attack where a malicious actor connects to a network hub and looks at all traffic on the network",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Patch update",
+    "definition": "A software and operating system update that addresses security vulnerabilities within a program or product",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Penetration testing",
+    "definition": "A simulated attack that helps identify vulnerabilities in systems, networks, websites, applications, and processes",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Ping of death",
+    "definition": "A type of DoS attack caused when a hacker pings a system by sending it an oversized ICMP packet that is bigger than 64KB",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Port",
+    "definition": "A software-based location that organizes the sending and receiving of data between devices on a network",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Port filtering",
+    "definition": "A firewall function that blocks or allows certain port numbers to limit unwanted communication",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Proxy server",
+    "definition": "A server that fulfills the requests of its clients by forwarding them to other servers",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Replay attack",
+    "definition": "A network attack performed when a malicious actor intercepts a data packet in transit and delays it or repeats it at another time",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Reverse proxy server",
+    "definition": "A server that regulates and restricts the Internet's access to an internal server",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Router",
+    "definition": "A network device that connects multiple networks together",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Secure File Transfer Protocol (SFTP)",
+    "definition": "A secure protocol used to transfer files from one device to another over a network",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Secure shell (SSH)",
+    "definition": "A security protocol used to create a shell with a remote system",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Security hardening",
+    "definition": "The process of strengthening a system to reduce its vulnerability and attack surface",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Security zone",
+    "definition": "A segment of a company’s network that protects the internal network from the internet",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Simple Network Management Protocol (SNMP)",
+    "definition": "A network protocol used for monitoring and managing devices on a network",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Smurf attack",
+    "definition": "A network attack performed when an attacker sniffs an authorized user’s IP address and floods it with ICMP packets",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Speed",
+    "definition": "The rate at which a device sends and receives data, measured by bits per second",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Stateful",
+    "definition": "A class of firewall that keeps track of information passing through it and proactively filters out threats",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Stateless",
+    "definition": "A class of firewall that operates based on predefined rules and that does not keep track of information from data packets",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Subnetting",
+    "definition": "The subdivision of a network into logical groups called subnets",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Switch",
+    "definition": "A device that makes connections between specific devices on a network by sending and receiving data between them",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Synchronize (SYN) flood attack",
+    "definition": "A type of DoS attack that simulates a TCP/IP connection and floods a server with SYN packets",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "TCP/IP model",
+    "definition": "A framework used to visualize how data is organized and transmitted across a network",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Transmission Control Protocol (TCP)",
+    "definition": "An internet communication protocol that allows two devices to form a connection and stream data",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Transmission control protocol (TCP) 3-way handshake",
+    "definition": "A three-step process used to establish an authenticated connection between two devices on a network",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Uncontrolled zone",
+    "definition": "The portion of the network outside the organization",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "User Datagram Protocol (UDP)",
+    "definition": "A connectionless protocol that does not establish a connection between devices before transmissions",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Virtual Private Network (VPN)",
+    "definition": "A network security service that changes your public IP address and masks your virtual location so that you can keep your data private when you are using a public network like the internet",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Wide Area Network (WAN)",
+    "definition": "A network that spans a large geographic area like a city, state, or country",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Wi-Fi Protected Access (WPA)",
+    "definition": "A wireless security protocol for devices to connect to the internet",
+    "source": "Course 3 glossary.pdf"
+  },
+  {
+    "term": "Absolute file path",
+    "definition": "The full file path, which starts from the root",
+    "source": "Course 4 glossary.pdf"
+  },
+  {
+    "term": "Application",
+    "definition": "A program that performs a specific task",
+    "source": "Course 4 glossary.pdf"
+  },
+  {
+    "term": "Argument (Linux)",
+    "definition": "Specific information needed by a command",
+    "source": "Course 4 glossary.pdf"
+  },
+  {
+    "term": "Bash",
+    "definition": "The default shell in most Linux distributions",
+    "source": "Course 4 glossary.pdf"
+  },
+  {
+    "term": "Basic Input/Output System (BIOS)",
+    "definition": "A microchip that contains loading instructions for the computer and is prevalent in older systems",
+    "source": "Course 4 glossary.pdf"
+  },
+  {
+    "term": "Bootloader",
+    "definition": "A software program that boots the operating system",
+    "source": "Course 4 glossary.pdf"
+  },
+  {
+    "term": "CentOS",
+    "definition": "An open-source distribution that is closely related to Red Hat",
+    "source": "Course 4 glossary.pdf"
+  },
+  {
+    "term": "Central Processing Unit (CPU)",
+    "definition": "A computer’s main processor, which is used to perform general computing tasks on a computer",
+    "source": "Course 4 glossary.pdf"
+  },
+  {
+    "term": "Command",
+    "definition": "An instruction telling the computer to do something",
+    "source": "Course 4 glossary.pdf"
+  },
+  {
+    "term": "Command-line interface (CLI)",
+    "definition": "A text-based user interface that uses commands to interact with the computer",
+    "source": "Course 4 glossary.pdf"
+  },
+  {
+    "term": "Date and time data",
+    "definition": "Data representing a date and/or time",
+    "source": "Course 4 glossary.pdf"
+  },
+  {
+    "term": "Digital forensics",
+    "definition": "The practice of collecting and analyzing data to determine what has happened after an attack",
+    "source": "Course 4 glossary.pdf"
+  },
+  {
+    "term": "Directory",
+    "definition": "A file that organizes where other files are stored",
+    "source": "Course 4 glossary.pdf"
+  },
+  {
+    "term": "Distributions",
+    "definition": "The different versions of Linux",
+    "source": "Course 4 glossary.pdf"
+  },
+  {
+    "term": "Exclusive operator",
+    "definition": "An operator that does not include the value of comparison",
+    "source": "Course 4 glossary.pdf"
+  },
+  {
+    "term": "File path",
+    "definition": "The location of a file or directory",
+    "source": "Course 4 glossary.pdf"
+  },
+  {
+    "term": "Filesystem Hierarchy Standard (FHS)",
+    "definition": "The component of the Linux OS that organizes data",
+    "source": "Course 4 glossary.pdf"
+  },
+  {
+    "term": "Filtering",
+    "definition": "Selecting data that match a certain condition",
+    "source": "Course 4 glossary.pdf"
+  },
+  {
+    "term": "Foreign key",
+    "definition": "A column in a table that is a primary key in another table",
+    "source": "Course 4 glossary.pdf"
+  },
+  {
+    "term": "Graphical user interface (GUI)",
+    "definition": "A user interface that uses icons on the screen to manage different tasks on the computer",
+    "source": "Course 4 glossary.pdf"
+  },
+  {
+    "term": "Hard drive",
+    "definition": "A hardware component used for long-term memory",
+    "source": "Course 4 glossary.pdf"
+  },
+  {
+    "term": "Inclusive operator",
+    "definition": "An operator that includes the value of comparison",
+    "source": "Course 4 glossary.pdf"
+  },
+  {
+    "term": "Internal hardware",
+    "definition": "The components required to run the computer",
+    "source": "Course 4 glossary.pdf"
+  },
+  {
+    "term": "Kali Linux ™",
+    "definition": "An open-source distribution of Linux that is widely used in the security industry",
+    "source": "Course 4 glossary.pdf"
+  },
+  {
+    "term": "Kernel",
+    "definition": "The component of the Linux OS that manages processes and memory",
+    "source": "Course 4 glossary.pdf"
+  },
+  {
+    "term": "Legacy operating system",
+    "definition": "An operating system that is outdated but still being used",
+    "source": "Course 4 glossary.pdf"
+  },
+  {
+    "term": "Numeric data",
+    "definition": "Data consisting of numbers",
+    "source": "Course 4 glossary.pdf"
+  },
+  {
+    "term": "Operator",
+    "definition": "A symbol or keyword that represents an operation",
+    "source": "Course 4 glossary.pdf"
+  },
+  {
+    "term": "Options",
+    "definition": "Input that modifies the behavior of a command",
+    "source": "Course 4 glossary.pdf"
+  },
+  {
+    "term": "Package",
+    "definition": "A piece of software that can be combined with other packages to form an application",
+    "source": "Course 4 glossary.pdf"
+  },
+  {
+    "term": "Package manager",
+    "definition": "A tool that helps users install, manage, and remove packages or applications",
+    "source": "Course 4 glossary.pdf"
+  },
+  {
+    "term": "Parrot",
+    "definition": "An open-source distribution that is commonly used for security",
+    "source": "Course 4 glossary.pdf"
+  },
+  {
+    "term": "Penetration test (pen test)",
+    "definition": "A simulated attack that helps identify vulnerabilities in systems, networks, websites, applications, and processes",
+    "source": "Course 4 glossary.pdf"
+  },
+  {
+    "term": "Peripheral devices",
+    "definition": "Hardware components that are attached and controlled by the computer system",
+    "source": "Course 4 glossary.pdf"
+  },
+  {
+    "term": "Permissions",
+    "definition": "The type of access granted for a file or directory",
+    "source": "Course 4 glossary.pdf"
+  },
+  {
+    "term": "Primary key",
+    "definition": "A column where every row has a unique entry",
+    "source": "Course 4 glossary.pdf"
+  },
+  {
+    "term": "Principle of least privilege",
+    "definition": "The concept of granting only the minimal access and authorization required to complete a task or function",
+    "source": "Course 4 glossary.pdf"
+  },
+  {
+    "term": "Query",
+    "definition": "A request for data from a database table or a combination of tables",
+    "source": "Course 4 glossary.pdf"
+  },
+  {
+    "term": "Random Access Memory (RAM)",
+    "definition": "A hardware component used for short-term memory",
+    "source": "Course 4 glossary.pdf"
+  },
+  {
+    "term": "Red Hat® Enterprise Linux® (also referred to simply as Red Hat in this course)",
+    "definition": "A subscription-based distribution of Linux built for enterprise use",
+    "source": "Course 4 glossary.pdf"
+  },
+  {
+    "term": "Relational database",
+    "definition": "A structured database containing tables that are related to each other",
+    "source": "Course 4 glossary.pdf"
+  },
+  {
+    "term": "Relative file path",
+    "definition": "A file path that starts from the user's current directory",
+    "source": "Course 4 glossary.pdf"
+  },
+  {
+    "term": "Root directory",
+    "definition": "The highest-level directory in Linux",
+    "source": "Course 4 glossary.pdf"
+  },
+  {
+    "term": "Root user (or superuser)",
+    "definition": "A user with elevated privileges to modify the system",
+    "source": "Course 4 glossary.pdf"
+  },
+  {
+    "term": "Shell",
+    "definition": "The command-line interpreter",
+    "source": "Course 4 glossary.pdf"
+  },
+  {
+    "term": "Standard error",
+    "definition": "An error message returned by the OS through the shell",
+    "source": "Course 4 glossary.pdf"
+  },
+  {
+    "term": "Standard input",
+    "definition": "Information received by the OS via the command line",
+    "source": "Course 4 glossary.pdf"
+  },
+  {
+    "term": "Standard output",
+    "definition": "Information returned by the OS through the shell",
+    "source": "Course 4 glossary.pdf"
+  },
+  {
+    "term": "String data",
+    "definition": "Data consisting of an ordered sequence of characters",
+    "source": "Course 4 glossary.pdf"
+  },
+  {
+    "term": "Syntax",
+    "definition": "The rules that determine what is correctly structured in a computing language",
+    "source": "Course 4 glossary.pdf"
+  },
+  {
+    "term": "Ubuntu",
+    "definition": "An open-source, user-friendly distribution that is widely used in security and other industries",
+    "source": "Course 4 glossary.pdf"
+  },
+  {
+    "term": "Unified Extensible Firmware Interface (UEFI)",
+    "definition": "A microchip that contains loading instructions for the computer and replaces BIOS on more modern systems",
+    "source": "Course 4 glossary.pdf"
+  },
+  {
+    "term": "User",
+    "definition": "The person interacting with a computer",
+    "source": "Course 4 glossary.pdf"
+  },
+  {
+    "term": "User interface",
+    "definition": "A program that allows the user to control the functions of the operating system",
+    "source": "Course 4 glossary.pdf"
+  },
+  {
+    "term": "Virtual machine (VM)",
+    "definition": "A virtual version of a physical computer",
+    "source": "Course 4 glossary.pdf"
+  },
+  {
+    "term": "Wildcard",
+    "definition": "A special character that can be substituted with any other character",
+    "source": "Course 4 glossary.pdf"
+  },
+  {
+    "term": "Access controls",
+    "definition": "Security controls that manage access, authorization, and accountability of information",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Adware",
+    "definition": "A type of legitimate software that is sometimes used to display digital advertisements in applications",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Advanced persistent threat (APT)",
+    "definition": "An instance when a threat actor maintains unauthorized access to a system for an extended period of time",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Algorithm",
+    "definition": "A set of rules used to solve a problem",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Angler phishing",
+    "definition": "A technique where attackers impersonate customer service representatives on social media",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Application programming interface (API) token",
+    "definition": "A small block of encrypted code that contains information about a user",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Asset classification",
+    "definition": "The practice of labeling assets based on sensitivity and importance to an organization",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Asset inventory",
+    "definition": "A catalog of assets that need to be protected",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Asset management",
+    "definition": "The process of tracking assets and the risks that affect them",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Asymmetric encryption",
+    "definition": "The use of a public and private key pair for encryption and decryption of data",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Attack surface",
+    "definition": "The characteristics and features of the areas where an attack can come from",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Attack tree",
+    "definition": "A diagram that maps threats to assets",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Attack vector",
+    "definition": "The pathways attackers use to penetrate security defenses",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Baiting",
+    "definition": "A social engineering tactic that tempts people into compromising their security",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Basic auth",
+    "definition": "The technology used to establish a user’s request to access a server",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Bit",
+    "definition": "The smallest unit of data measurement on a computer",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Brute force attack",
+    "definition": "The trial and error process of discovering private information",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Bug bounty",
+    "definition": "Programs that encourage freelance hackers to find and report vulnerabilities",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Cipher",
+    "definition": "An algorithm that encrypts information",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Common Vulnerabilities and Exposures (CVE®) list",
+    "definition": "An openly accessible dictionary of known vulnerabilities and exposures",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Common Vulnerability Scoring System (CVSS)",
+    "definition": "A measurement system that scores the severity of a vulnerability",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Cross-site scripting (XSS)",
+    "definition": "An injection attack that inserts code into a vulnerable website or web application",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Cryptojacking",
+    "definition": "A form of malware that installs software to illegally mine cryptocurrencies",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Cryptographic key",
+    "definition": "A mechanism that decrypts ciphertext",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Cryptography",
+    "definition": "The process of transforming information into a form that unintended readers can’t understand",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "CVE Numbering Authority (CNA)",
+    "definition": "An organization that volunteers to analyze and distribute information on eligible CVEs",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Data",
+    "definition": "Information that is translated, processed, or stored by a computer",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Data at rest",
+    "definition": "Data not currently being accessed",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Data in transit",
+    "definition": "Data traveling from one point to another",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Data in use",
+    "definition": "Data being accessed by one or more users",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Data custodian",
+    "definition": "Anyone or anything that’s responsible for the safe handling, transport, and storage of information",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Data owner",
+    "definition": "The person that decides who can access, edit, use, or destroy their information",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Defense in depth",
+    "definition": "A layered approach to vulnerability management that reduces risk",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Digital certificate",
+    "definition": "A file that verifies the identity of a public key holder",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "DOM-based XSS attack",
+    "definition": "An instance when malicious script exists in the webpage a browser loads",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Dropper",
+    "definition": "A type of malware that comes packed with malicious code which is delivered and installed onto a target system",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Exploit",
+    "definition": "A way of taking advantage of a vulnerability",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Exposure",
+    "definition": "A mistake that can be exploited by a threat",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Fileless malware",
+    "definition": "Malware that does not need to be installed by the user because it uses legitimate programs that are already installed to infect a computer",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Hash collision",
+    "definition": "An instance when different inputs produce the same hash value",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Hash function",
+    "definition": "An algorithm that produces a code that can’t be decrypted",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Hash table",
+    "definition": "A data structure that's used to store and reference hash values",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Information privacy",
+    "definition": "The protection of unauthorized access and distribution of data",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Information security (InfoSec)",
+    "definition": "The practice of keeping data in all states away from unauthorized users",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Injection attack",
+    "definition": "Malicious code inserted into a vulnerable application",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Input validation",
+    "definition": "Programming that validates inputs from users and other programs",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Loader",
+    "definition": "A type of malware that downloads strains of malicious code from an external source and installs them onto a target system",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "MITRE",
+    "definition": "A collection of non-profit research and development centers",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Non-repudiation",
+    "definition": "The concept that the authenticity of information can’t be denied",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "OAuth",
+    "definition": "An open-standard authorization protocol that shares designated access between applications",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Process of Attack Simulation and Threat Analysis (PASTA)",
+    "definition": "A popular threat modeling framework that’s used across many industries",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Payment Card Industry Data Security Standards (PCI DSS)",
+    "definition": "A set of security standards formed by major organizations in the financial industry",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Phishing kit",
+    "definition": "A collection of software tools needed to launch a phishing campaign",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Policy",
+    "definition": "A set of rules that reduce risk and protect information",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Potentially unwanted application (PUA)",
+    "definition": "A type of unwanted software that is bundled in with legitimate programs which might display ads, cause device slowdown, or install other software",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Prepared statement",
+    "definition": "A coding technique that executes SQL statements before passing them onto the database",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Procedures",
+    "definition": "Step-by-step instructions to perform a specific security task",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Public key infrastructure (PKI)",
+    "definition": "An an encryption framework that secures the exchange of online information",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Quid pro quo",
+    "definition": "A type of baiting used to trick someone into believing that they’ll be rewarded in return for sharing access, information, or money",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Rainbow table",
+    "definition": "A file of pre-generated hash values and their associated plaintext",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Regulations",
+    "definition": "Rules set by a government or other authority to control the way something is done",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Reflected XSS attack",
+    "definition": "An instance when malicious script is sent to a server and activated during the server’s response",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Rootkit",
+    "definition": "Malware that provides remote, administrative access to a computer",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Salting",
+    "definition": "An additional safeguard that’s used to strengthen hash functions",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Scareware",
+    "definition": "Malware that employs tactics to frighten users into infecting their device",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Security assessment",
+    "definition": "A check to determined how resilient current security implementations against threats",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Separation of duties",
+    "definition": "The principle that users should not be given levels of authorization that would allow them to misuse a system",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Session",
+    "definition": "A sequence of network HTTP basic auth requests and responses associated with the same user",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Session cookie",
+    "definition": "A token that websites use to validate a session and determine how long that session should last",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Session hijacking",
+    "definition": "An event when attackers obtain a legitimate user’s session ID",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Session ID",
+    "definition": "A unique token that identifies a user and their device while accessing a system",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Single sign-on (SSO)",
+    "definition": "A technology that combines several different logins into one",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Smishing",
+    "definition": "The use of text messages to trick users to obtain sensitive information or to impersonate a known source",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Spyware",
+    "definition": "Malware that’s used to gather and sell information without consent",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "SQL injection",
+    "definition": "An attack that executes unexpected queries on a database",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Standards",
+    "definition": "References that inform how to set policies",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Stored XSS attack",
+    "definition": "An instance when a malicious script is injected directly on the server",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Symmetric encryption",
+    "definition": "The use of a single secret key to exchange information",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Tailgating",
+    "definition": "A social engineering tactic in which unauthorized people follow an authorized person into a restricted area",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Threat modeling",
+    "definition": "The process of identifying assets, their vulnerabilities, and how each is exposed to threats",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Trojan horse",
+    "definition": "Malware that looks like a legitimate file or program",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "User provisioning",
+    "definition": "The process of creating and maintaining a user's digital identity",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Vulnerability scanner",
+    "definition": "Software that automatically compares existing common vulnerabilities and exposures against the technologies on the network",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Vulnerability assessment",
+    "definition": "The internal review process of a company’s security systems",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Vulnerability management",
+    "definition": "The process of finding and patching vulnerabilities",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Whaling",
+    "definition": "A category of spear phishing attempts that are aimed at high-ranking executives in an organization",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Web-based exploits",
+    "definition": "Malicious code or behavior that’s used to take advantage of coding flaws in a web application",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Worm",
+    "definition": "Malware that can duplicate and spread itself across systems on its own",
+    "source": "Course 5 glossary.pdf"
+  },
+  {
+    "term": "Zero-day",
+    "definition": "An exploit that was previously unknown",
+    "source": "Course 5 glossary.pdf"
+  }
+]
